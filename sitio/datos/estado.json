@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-11-30T06:30:22+00:00",
+  "actualizado": "2026-12-07T16:59:33+00:00",
   "version": "0.3.0",
   "fuentes": {
     "ine_ipc": {
-      "estado": "ok",
-      "error": null,
+      "estado": "error",
+      "error": "ErrorDescarga: no se pudo descargar https://www.ine.es/wstempus/js/ES/DATOS_TABLA/79184?nult=24: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /wstempus/js/ES/DATOS_TABLA/79184?nult=24 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
       "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
       "series": {}
     },
     "esios_pvpc": {
       "estado": "ok",
       "error": null,
-      "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
+      "ultima_actualizacion_correcta": "2026-12-07T16:59:33+00:00",
       "series": {
         "pvpc": {
-          "ultimo_dato": "2026-11-30",
-          "n_datos": 2009,
+          "ultimo_dato": "2026-12-07",
+          "n_datos": 2016,
           "dato_nuevo": true
         }
       }
@@ -23,7 +23,7 @@
     "boe_tur": {
       "estado": "ok",
       "error": null,
-      "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
+      "ultima_actualizacion_correcta": "2026-12-07T16:59:33+00:00",
       "series": {
         "tur2": {
           "ultimo_dato": "2026-10-01",
@@ -35,11 +35,11 @@
     "omie": {
       "estado": "ok",
       "error": null,
-      "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
+      "ultima_actualizacion_correcta": "2026-12-07T16:59:33+00:00",
       "series": {
         "omie": {
-          "ultimo_dato": "2026-11-30",
-          "n_datos": 2523,
+          "ultimo_dato": "2026-12-08",
+          "n_datos": 2531,
           "dato_nuevo": true
         }
       }
@@ -47,11 +47,11 @@
     "mibgas": {
       "estado": "ok",
       "error": null,
-      "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
+      "ultima_actualizacion_correcta": "2026-12-07T16:59:33+00:00",
       "series": {
         "mibgas": {
-          "ultimo_dato": "2026-11-29",
-          "n_datos": 2525,
+          "ultimo_dato": "2026-12-06",
+          "n_datos": 2532,
           "dato_nuevo": true
         }
       }
@@ -59,16 +59,16 @@
     "boletin_petrolero": {
       "estado": "ok",
       "error": null,
-      "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
+      "ultima_actualizacion_correcta": "2026-12-07T16:59:33+00:00",
       "series": {
         "gasoleo_a": {
-          "ultimo_dato": "2026-11-23",
-          "n_datos": 354,
+          "ultimo_dato": "2026-11-30",
+          "n_datos": 355,
           "dato_nuevo": true
         },
         "gasoleo_c": {
-          "ultimo_dato": "2026-11-23",
-          "n_datos": 354,
+          "ultimo_dato": "2026-11-30",
+          "n_datos": 355,
           "dato_nuevo": true
         }
       }
@@ -76,7 +76,7 @@
     "boe_butano": {
       "estado": "ok",
       "error": null,
-      "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
+      "ultima_actualizacion_correcta": "2026-12-07T16:59:33+00:00",
       "series": {
         "butano": {
           "ultimo_dato": "2026-11-17",
@@ -88,7 +88,7 @@
     "avebiom": {
       "estado": "ok",
       "error": null,
-      "ultima_actualizacion_correcta": "2026-11-30T06:30:22+00:00",
+      "ultima_actualizacion_correcta": "2026-12-07T16:59:33+00:00",
       "series": {
         "pellet_saco": {
           "ultimo_dato": "2026-07-01",
@@ -103,5 +103,5 @@
       }
     }
   },
-  "ejecucion_url": "https://github.com/pablopardopazosgestan/cuadro-mando-precios-energia/actions/runs/46366718151"
+  "ejecucion_url": "https://github.com/pablopardopazosgestan/cuadro-mando-precios-energia/actions/runs/47873095465"
 }
